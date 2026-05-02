@@ -1,2 +1,2 @@
 # stocktails
-pplication web de recherche de cocktails par ingrédients
+Application web de recherche de cocktails par ingrédients
